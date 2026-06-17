@@ -1,0 +1,1 @@
+Um levantamento de requisitos para um sistema de conversão de moedas deve identificar as funcionalidades, regras de negócio e requisitos técnicos necessários para atender às necessidades dos usuários.
